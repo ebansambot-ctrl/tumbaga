@@ -178,7 +178,7 @@ export default function Home() {
             <h2>Have a project in mind?<br />Let&apos;s talk.</h2>
           </div>
           <div className="contact-actions">
-            <a className="button button-primary" href="mailto:evanz@example.com">Send an email <span>↗</span></a>
+            <a className="button button-primary" href="mailto:kyleevanz13@gmail.com">Send an email <span>↗</span></a>
             <div className="social-links" aria-label="Social links">
               <a href="https://www.instagram.com/ebansotch?fqnt=MW56bDljYWQyNncwZA%3D%3D&utm_source=qr" target="_blank" rel="noreferrer" aria-label="Instagram">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" /></svg>
